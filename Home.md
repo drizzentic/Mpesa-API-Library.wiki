@@ -14,4 +14,5 @@ Under the config folder edit the config.php. Replace the values with the ones su
 ## Testing.
 To test the library replace the variables in the example.php with the correct variables.
 
-`$mpesaclient->processCheckOutRequest($Password,MERCHANT_ID,TRANSACTIONID,REFEREBCEID,AMOUNT,MSISDN,CALLBACK_URL);`
+`$mpesaclient->processCheckOutRequest($Password,MERCHANT_ID,TRANSACTIONID,REFERENCEID,
+AMOUNT,MSISDN,CALLBACK_URL);`
